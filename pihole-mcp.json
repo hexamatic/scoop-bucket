@@ -1,19 +1,19 @@
 {
-    "version": "0.10.1",
+    "version": "0.11.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hexamatic/pihole-mcp/releases/download/v0.10.1/pihole-mcp_0.10.1_windows_amd64.zip",
+            "url": "https://github.com/hexamatic/pihole-mcp/releases/download/v0.11.0/pihole-mcp_0.11.0_windows_amd64.zip",
             "bin": [
                 "pihole-mcp.exe"
             ],
-            "hash": "7ad7c097d1e1fbc2d27809983710d89b4cd7870443f6b13d25407a5c23dee857"
+            "hash": "ce5a3ae605e73f19ec61ece1ed1d2f2fb55f0a5a7e264b1f04844a61e992f6ad"
         },
         "arm64": {
-            "url": "https://github.com/hexamatic/pihole-mcp/releases/download/v0.10.1/pihole-mcp_0.10.1_windows_arm64.zip",
+            "url": "https://github.com/hexamatic/pihole-mcp/releases/download/v0.11.0/pihole-mcp_0.11.0_windows_arm64.zip",
             "bin": [
                 "pihole-mcp.exe"
             ],
-            "hash": "764ffbdf15120b441d6d3e952017ce3384fab5281e6c6b10477ed1f1335bd1ed"
+            "hash": "214815d2cb35e58e7ecff15aca68a08a64d057d4d53626ce66b39f2667e88566"
         }
     },
     "homepage": "https://github.com/hexamatic/pihole-mcp",
